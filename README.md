@@ -27,7 +27,7 @@ This project is an Android game that utilizes sensors and GPS location. It featu
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/NoaGilboa/24A10357-NoaGilboa-206375057.git
+git clone https://github.com/NoaGilboa/Android-game.git
 ```
 
 2. Open the project in Android Studio.
